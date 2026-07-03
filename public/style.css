@@ -1,0 +1,85 @@
+body {
+
+    font-family: Arial, sans-serif;
+    margin-top: 80px;
+    text-align: center;
+
+}
+
+.toggle-container {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+}
+
+.switch {
+
+    position: relative;
+    display: inline-block;
+    width: 70px;
+    height: 36px;
+
+}
+
+.switch input {
+
+    display: none;
+
+}
+
+.slider {
+
+    position: absolute;
+    cursor: pointer;
+
+    inset: 0;
+
+    background: #bbb;
+
+    border-radius: 36px;
+
+    transition: .3s;
+
+}
+
+.slider::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 28px;
+    height: 28px;
+
+    left: 4px;
+    bottom: 4px;
+
+    background: white;
+
+    border-radius: 50%;
+
+    transition: .3s;
+
+}
+
+input:checked + .slider {
+
+    background: #2196F3;
+
+}
+
+input:checked + .slider::before {
+
+    transform: translateX(34px);
+
+}
+
+#status {
+
+    margin-top: 25px;
+    font-size: 18px;
+
+}
